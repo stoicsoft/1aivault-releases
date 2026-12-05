@@ -1,102 +1,120 @@
-# 1AIVault Releases
+<p align="center">
+  <a href="https://1aivault.com"><img src="images/banner.png" alt="1AIVault: Keep what your AI tools learn about your company." width="100%"></a>
+</p>
 
-This repository hosts the release artifacts and update manifests for [1AIVault](https://1aivault.com) — your portable AI vault for memories, skills, and configurations across every AI tool.
+<h1 align="center">1AIVault</h1>
 
-## About 1AIVault
+<p align="center"><strong>One memory vault for every AI tool you use.</strong></p>
 
-**Your memory. Every AI. One vault.**
+<p align="center">
+  <a href="https://github.com/stoicsoft/1aivault-releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/stoicsoft/1aivault-releases?label=latest&color=1D4E89"></a>
+  <img alt="Platforms" src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-1D4E89">
+</p>
 
-1AIVault is a local-first desktop app that captures memories, decisions, preferences, and skills once, then makes them available to every AI tool you use via the Model Context Protocol (MCP).
-
-| Feature | Description |
-|---------|-------------|
-| **Portable Memory Vault** | A single SQLite vault on your machine — no servers, no cloud lock-in |
-| **MCP Server** | Built-in MCP server exposes your vault to Claude Desktop, Claude Code, Cursor, Cline, Codex, and any MCP-compatible client |
-| **Skills** | Author `.skill.md` files once and load them into any AI tool on demand |
-| **Conversation Capture** | Auto-import conversations from Claude Code, Cursor, Cline, Claude Desktop, ChatGPT, Codex, Windsurf |
-| **Browser Bridge** | Companion browser extension pipes web-based AI chats straight into the vault |
-| **Topic Classification** | Local Ollama-powered classifier groups entries into topics with auto-generated digests |
-| **Brain View** | Force-directed graph of how your topics connect across sources |
-| **Tier Promotion** | Frequently-used memories surface to long-term tiers automatically |
-| **Claude Code Sync** | Push vault entries into per-project `CLAUDE.md` and memory files |
-
-## Auto-Updates
-
-1AIVault includes automatic updates. When a new version is available, you'll be notified within the app and can update with a single click.
-
-The app checks for updates from this repository using [electron-updater](https://www.electron.build/auto-update).
-
-## Release Assets
-
-Each release includes:
-
-```
-├── 1AIVault-{version}-mac-arm64.dmg           # macOS Apple Silicon (DMG)
-├── 1AIVault-{version}-mac-arm64.dmg.blockmap
-├── 1AIVault-{version}-mac-arm64.zip           # macOS Apple Silicon (ZIP, used by autoupdater)
-├── 1AIVault-{version}-mac-arm64.zip.blockmap
-├── 1AIVault-{version}-mac-x64.dmg             # macOS Intel (DMG)
-├── 1AIVault-{version}-mac-x64.dmg.blockmap
-├── 1AIVault-{version}-mac-x64.zip             # macOS Intel (ZIP)
-├── 1AIVault-{version}-mac-x64.zip.blockmap
-├── 1AIVault-Setup-{version}.exe               # Windows Installer (NSIS)
-├── 1AIVault-Setup-{version}.exe.blockmap
-├── 1AIVault-{version}.exe                     # Windows Portable
-├── 1AIVault-{version}.AppImage                # Linux AppImage
-├── 1aivault_{version}_amd64.deb               # Linux Debian
-├── latest-mac.yml                             # macOS update manifest
-├── latest.yml                                 # Windows update manifest
-└── latest-linux.yml                           # Linux update manifest
-```
-
-## Verifying Downloads
-
-All release artifacts are signed where supported:
-
-- **macOS**: Notarized by Apple and signed with Developer ID
-- **Windows**: Code-signed installer
-- **Linux**: SHA512 checksums in the YAML manifests
-
-To verify a download, check the SHA512 hash against the corresponding `.yml` manifest file.
-
-## System Requirements
-
-| Platform | Minimum Version |
-|----------|-----------------|
-| macOS | 11 (Big Sur) or later |
-| Windows | Windows 10 or later |
-| Linux | Ubuntu 20.04, Debian 11, or equivalent |
-
-**Hardware:**
-- 4 GB RAM (8 GB recommended if running local topic-classification models)
-- 300 MB disk space, plus room for your vault DB
-
-## Data Locations
-
-1AIVault stores everything locally under `~/.1aivault/`:
-
-```
-~/.1aivault/
-├── vault.db         # SQLite (WAL mode) — memories, skills, links, topics
-├── skills/          # .skill.md files
-└── backups/         # Pre-migration DB snapshots (last 7 kept)
-```
-
-Nothing leaves your machine unless you opt in to telemetry or crash reporting.
-
-## License
-
-1AIVault is commercial software. See [1aivault.com](https://1aivault.com) for pricing and terms.
-
-## Support
-
-- **Issues**: [GitHub Issues](https://github.com/stoicsoft/1aivault-releases/issues)
-- **Email**: hello@stoicsoft.com
-
-## Links
-
-- [Website](https://1aivault.com)
+<p align="center">
+  <a href="https://github.com/stoicsoft/1aivault-releases/releases/latest"><strong>Download</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://1aivault.com">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://1aivault.com/download#changelog">Changelog</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/stoicsoft/1aivault-releases/issues">Report an issue</a>
+</p>
 
 ---
 
-Built with care by [StoicSoft](https://stoicsoft.com)
+1AIVault is a local-first desktop app that collects what you tell your AI tools and gives it back to all of them. It imports your conversations from Claude Code, Codex, Cursor, Gemini CLI and other tools, sorts them into topics, and serves them over MCP, so the next session in any tool starts already knowing your projects, decisions and preferences. It is for people who use more than one AI tool and are tired of explaining the same context again.
+
+- **Your vault stays on your computer.** It is a local SQLite database, with no 1AIVault account and no cloud copy. Search runs on your device.
+- **Connect once, recall everywhere.** 1AIVault installs its MCP server into the AI apps it finds, and the server reads the vault even when the app window is closed.
+- **Free up to 2,000 entries.** Pro is a one-time license, not a subscription.
+
+## Download
+
+<!-- release:download -->
+**Latest: [v1.22.2](https://github.com/stoicsoft/1aivault-releases/releases/tag/v1.22.2)**, released December 5, 2026.
+
+| Platform | Download | Size |
+|---|---|---|
+| macOS, Apple silicon | [`1AIVault-1.22.2-mac-arm64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.2/1AIVault-1.22.2-mac-arm64.dmg) | 205 MB |
+| macOS, Intel | [`1AIVault-1.22.2-mac-x64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.2/1AIVault-1.22.2-mac-x64.dmg) | 213 MB |
+| Windows installer | [`1AIVault-Setup-1.22.2.exe`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.2/1AIVault-Setup-1.22.2.exe) | 181 MB |
+| Windows, portable | [`1AIVault-1.22.2-portable.exe`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.2/1AIVault-1.22.2-portable.exe) | 180 MB |
+| Linux, AppImage | [`1AIVault-1.22.2-x86_64.AppImage`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.2/1AIVault-1.22.2-x86_64.AppImage) | 202 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1AIVault-1.22.2-amd64.deb`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.2/1AIVault-1.22.2-amd64.deb) | 126 MB |
+<!-- /release:download -->
+
+On a Mac, pick the `.dmg` for your chip (Apple silicon for M-series Macs). On Windows, the `Setup` installer updates itself; the `-portable.exe` is not in the update feed, so you download each new version yourself. On Linux, use the `.deb` on Debian or Ubuntu and the AppImage elsewhere. The same download runs Free and Pro: a license key unlocks Pro.
+Older versions are on the [Releases](https://github.com/stoicsoft/1aivault-releases/releases) page.
+
+<!-- release:notes -->
+## What's new in 1.22.2
+
+This release also contains the changes from 1.22.0 and 1.22.1, which were not released on their own.
+
+- **One MCP name in every AI tool.** 1AIVault's MCP server is now listed as `stoicsoft_1aivault` and runs through the StoicSoft MCP gateway inside the app. Your existing `oneaivault` entries move over on first start, with every changed file backed up first.
+- **Mistral Vibe and DeepSeek Harness join Chat.** When installed, either can answer in Chat, take a Council seat, write the Council's synthesis and draft memory improvements. Both run read-only.
+- **Mistral Vibe in Auto-Inject and memory import.** Auto-Inject can write your vault context into Vibe's `AGENTS.md`, and memory import reads that file.
+- **More AI tools in Install MCP.** Amp, Command Code, GitHub Copilot CLI and Qwen Code are now listed, and new tools appear as the StoicSoft agent catalog grows.
+- **Fixes:** Antigravity now finds 1AIVault in the file it reads; installing into a settings file with comments no longer wipes it; the Intel Mac app no longer carries Apple silicon components.
+
+[Full release notes](https://github.com/stoicsoft/1aivault-releases/releases/tag/v1.22.2)
+<!-- /release:notes -->
+
+## Features
+
+### Capture and organize
+
+- **Import your conversations.** Chat history from Claude Code, Codex, Gemini CLI, Cursor, Cline, OpenCode, GitHub Copilot and more, once or live as you work. A browser extension captures ChatGPT, Claude and Grok web chats, and you can bring in ChatGPT exports, claude.ai memory, Obsidian and Notion exports and your `CLAUDE.md` or rules files.
+- **Topics that keep themselves current.** Every entry is classified into topics with a running digest, by a local model through Ollama or an AI CLI you already use. Duplicates and contradictions go to a Conflicts list for you to settle.
+- **Relationship maps.** Draw how projects, topics and memories relate, and connected AI tools follow those connections when they answer.
+- **Workspaces.** Give each project or client its own vault. AI tools working inside a bound project folder read and write that folder's workspace.
+
+### Recall in every tool
+
+- **MCP server in one click.** Connect Claude Code, Claude Desktop, Codex, Cursor, Gemini CLI, Cline, Antigravity and other MCP apps. Tools search the vault with keyword and on-device semantic search.
+- **Auto-Inject.** Write a short brief of your most relevant context into each tool's instructions file, so a new session starts caught up. You preview it first, and 1AIVault never touches the parts of the file you wrote.
+- **Neuron and Focus Briefs.** See exactly how each recall was made, and build a task-ready brief of the memories that matter for what you are doing now.
+
+### Ask, decide and reuse
+
+- **Chat and Council.** @mention several of your installed coding CLIs in one chat with your vault in every turn, or have a panel of agents vote on a decision that you accept or reject.
+- **Skills and MCP Registry.** Keep one library of skills and convert them for other CLIs, and define MCP servers once, then apply them to each AI app after reviewing the diff.
+- **Agent Usage.** See sessions, tokens and list-price estimates from the logs your AI tools already write, computed on your machine and off until you turn it on.
+
+### Protect and sync
+
+- **Secret Vault.** API keys, tokens and passwords found in your memories move into an encrypted Secret Vault, and AI tools can use a key by name without the value entering the chat.
+- **Folder sync and Vault Lock (Pro).** Keep devices in step through a folder you choose, such as Dropbox, iCloud Drive, OneDrive or your own server, encrypted or readable, and lock the app behind a passphrase.
+
+## Updates
+
+1AIVault updates itself with [electron-updater](https://www.electron.build/docs/features/auto-update). Each release carries three update files, `latest-mac.yml`, `latest.yml` (Windows) and `latest-linux.yml`, which list the files for that platform with their size and SHA-512 hash; the app checks the hash before it installs an update. `latest-mac.yml` lists the macOS `.zip` and `.dmg` files, `latest.yml` the `Setup` installer, and `latest-linux.yml` the AppImage and `.deb`. The `.blockmap` files attached next to the macOS and Windows builds let the updater download only the parts that changed. Only published releases are served as updates, drafts are not.
+
+## System requirements
+
+| Platform | Requirement |
+|---|---|
+| macOS | macOS 13 Ventura or later, Apple silicon or Intel. Older Macs can keep using 1AIVault 1.18.0. |
+| Windows | Windows 10 or 11, 64-bit |
+| Linux | 64-bit (x86_64); `.deb` for Debian/Ubuntu, AppImage for other distributions |
+
+## Pricing
+
+| | Free | Pro |
+|---|---|---|
+| Price | $0, forever | One-time: $29 for 1 device, $59 for 3, $89 for 5 |
+| Entries | 2,000 | Unlimited |
+| Topics | 50 | Unlimited |
+| Devices | 1 | 1, 3 or 5 |
+
+Free includes every MCP integration, the browser extension, topic classification, skills and JSON export, and reading and deleting stay free past the cap. Pro adds Rich and Max auto-inject, per-project targets, folder sync, Vault Lock and publishing skill packs. Every Pro license includes 12 months of updates; after that the app keeps working on the last version you received, and renewing re-enables updates. Commercial team use is $50 per seat per year. There is a 7-day money-back guarantee, and 1AIVault is also included in StoicSoft bundles. See [1aivault.com/pricing](https://1aivault.com/pricing).
+
+## Support
+
+- **Bugs and requests:** [GitHub Issues](https://github.com/stoicsoft/1aivault-releases/issues)
+- **Email:** hello@stoicsoft.com
+
+---
+
+<p align="center">Made by <a href="https://stoicsoft.com">StoicSoft</a> · This repository hosts installers and the update feed; the source code lives elsewhere.</p>
