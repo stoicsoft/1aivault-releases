@@ -87,6 +87,34 @@ This release also contains the changes from 1.22.0 and 1.22.1, which were not re
 - **Secret Vault.** API keys, tokens and passwords found in your memories move into an encrypted Secret Vault, and AI tools can use a key by name without the value entering the chat.
 - **Folder sync and Vault Lock (Pro).** Keep devices in step through a folder you choose, such as Dropbox, iCloud Drive, OneDrive or your own server, encrypted or readable, and lock the app behind a passphrase.
 
+## Screenshots
+
+<p align="center"><img src="images/screenshots/01-dashboard.jpg" alt="1AIVault dashboard with memory, topic, classification and source totals, a 26-week memory activity heatmap, usage and vault status cards, and a recent activity list of saves from Kimi Code, Codex, Gemini and Cline" width="100%"></p>
+<p align="center"><sub><b>Dashboard.</b> Memory and topic counts, a 26-week activity map, sync status and the latest saves from each AI tool, in one window.</sub></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/02-topics.jpg" alt="Entries view with the topics list on the left and a topic called Ledgerline Billing open, showing its digest, aliases, sources and a timeline of 50 entries" width="380"><br><sub><b>Topics.</b> Each topic keeps a running digest, the tools its entries came from and a dated timeline of those entries, and you can refresh or reclassify it.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/03-workspaces.jpg" alt="Workspace switcher open in the sidebar over the Workspaces settings page, listing four workspaces with their entry counts and bound project folders" width="380"><br><sub><b>Workspaces.</b> Keep a separate vault for each project or client, switch from the sidebar, and bind project folders so AI tools working there use that workspace.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/04-mcp-connection.jpg" alt="Connection page on the Install MCP tab, listing AI tools such as ChatGPT, Codex CLI, Gemini CLI, Kimi Code, Antigravity CLI and Cursor with Install or Uninstall buttons" width="380"><br><sub><b>Install MCP.</b> 1AIVault finds the AI tools on your computer and adds its MCP server to each one with a click; Auto-Inject, Activity, Memory Reads and Diagnostics are on the same page.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/05-neuron.jpg" alt="Neuron page with embedding coverage, tokens per recall, semantic health and recall latency cards, a list of recent recalls, and the recall route chart for one query" width="380"><br><sub><b>Neuron.</b> Every recall an AI tool makes is traced, so you can replay how keyword and semantic search found the entries it got back.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/06-chat.jpg" alt="Unified Chat with a question addressed to @claude and @codex, and Claude Code's answer drawn from the vault" width="380"><br><sub><b>Chat.</b> Ask several of your installed coding CLIs at once with @mentions, and each one answers with your vault as context.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/07-council.jpg" alt="Council session on the question Free tier or trial, with Claude Code, Codex, Gemini and OpenCode each voting with a confidence score and the memories they cite" width="380"><br><sub><b>Council.</b> A panel of agents votes on a decision, each citing the memories it used, and you accept or reject the verdict.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/08-skills.jpg" alt="Skills library listing six skills such as code_review_checklist and decision_log, with the selected skill's Markdown open and a Convert button" width="380"><br><sub><b>Skills.</b> Keep one library of skills, edit them in place, and convert a skill for Claude Code, Codex, OpenCode, Gemini or Qwen.</sub></td>
+    <td width="50%" valign="top"><img src="images/screenshots/09-agent-usage.jpg" alt="Agent Usage analysis with session, prompt, token and list-price cards, a heatmap of when you work, and the tool mix between Claude Code and Codex" width="380"><br><sub><b>Agent Usage.</b> Sessions, tokens and list-price estimates read from the logs your AI tools already write, computed on your computer.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="images/screenshots/10-secret-vault.jpg" alt="Secrets view with an inbox of three items to review and a table of stored secret names with their kind, how many memories use them, when they were last used and their AI access setting" width="380"><br><sub><b>Secret Vault.</b> Keys found in your memories move here, and when an AI tool asks for one by name you decide, per secret, whether it gets it.</sub></td>
+    <td></td>
+  </tr>
+</table>
+
 ## Updates
 
 1AIVault updates itself with [electron-updater](https://www.electron.build/docs/features/auto-update). Each release carries three update files, `latest-mac.yml`, `latest.yml` (Windows) and `latest-linux.yml`, which list the files for that platform with their size and SHA-512 hash; the app checks the hash before it installs an update. `latest-mac.yml` lists the macOS `.zip` and `.dmg` files, `latest.yml` the `Setup` installer, and `latest-linux.yml` the AppImage and `.deb`. The `.blockmap` files attached next to the macOS and Windows builds let the updater download only the parts that changed. Only published releases are served as updates, drafts are not.
