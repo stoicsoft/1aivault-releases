@@ -32,33 +32,32 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.22.2](https://github.com/stoicsoft/1aivault-releases/releases/tag/v1.22.2)**, released December 5, 2026.
+**Latest: [v1.22.3](https://github.com/stoicsoft/1aivault-releases/releases/tag/v1.22.3)**, released December 8, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1AIVault-1.22.2-mac-arm64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.2/1AIVault-1.22.2-mac-arm64.dmg) | 205 MB |
-| macOS, Intel | [`1AIVault-1.22.2-mac-x64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.2/1AIVault-1.22.2-mac-x64.dmg) | 213 MB |
-| Windows installer | [`1AIVault-Setup-1.22.2.exe`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.2/1AIVault-Setup-1.22.2.exe) | 181 MB |
-| Windows, portable | [`1AIVault-1.22.2-portable.exe`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.2/1AIVault-1.22.2-portable.exe) | 180 MB |
-| Linux, AppImage | [`1AIVault-1.22.2-x86_64.AppImage`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.2/1AIVault-1.22.2-x86_64.AppImage) | 202 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1AIVault-1.22.2-amd64.deb`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.2/1AIVault-1.22.2-amd64.deb) | 126 MB |
+| macOS, Apple silicon | [`1AIVault-1.22.3-mac-arm64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.3/1AIVault-1.22.3-mac-arm64.dmg) | 197 MB |
+| macOS, Intel | [`1AIVault-1.22.3-mac-x64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.3/1AIVault-1.22.3-mac-x64.dmg) | 213 MB |
+| Windows installer | [`1AIVault-Setup-1.22.3.exe`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.3/1AIVault-Setup-1.22.3.exe) | 181 MB |
+| Windows, portable | [`1AIVault-1.22.3-portable.exe`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.3/1AIVault-1.22.3-portable.exe) | 180 MB |
+| Linux, AppImage | [`1AIVault-1.22.3-x86_64.AppImage`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.3/1AIVault-1.22.3-x86_64.AppImage) | 202 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1AIVault-1.22.3-amd64.deb`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.3/1AIVault-1.22.3-amd64.deb) | 126 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `.dmg` for your chip (Apple silicon for M-series Macs). On Windows, the `Setup` installer updates itself; the `-portable.exe` is not in the update feed, so you download each new version yourself. On Linux, use the `.deb` on Debian or Ubuntu and the AppImage elsewhere. The same download runs Free and Pro: a license key unlocks Pro.
 Older versions are on the [Releases](https://github.com/stoicsoft/1aivault-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.22.2
+## What's new in 1.22.3
 
-This release also contains the changes from 1.22.0 and 1.22.1, which were not released on their own.
+- **OpenCode 2 conversations reach your vault.** OpenCode 2 keeps its sessions in a new place, so none of the conversations started in it were imported.
+- **OpenCode 2 in the Usage view.** Sessions started in OpenCode 2 are now counted, and a session OpenCode 2 carried over from OpenCode 1 is counted once.
+- **OpenCode installed as `opencode2`.** OpenCode 2's npm package installs only the `opencode2` command.
+- **Chat with OpenCode 2.** Chat turns on OpenCode 2 run as they do on OpenCode 1, and OpenCode 2 can use your vault's MCP tools during a chat.
+- **Fixed openCode usage showing the model as "unknown".** The Usage view recorded every OpenCode session with the model "unknown" and without the cost OpenCode reported.
+- **Fixed openCode 2 failures showing only a general message.** When an OpenCode 2 chat turn fails, for example because its model is unavailable, Chat now shows OpenCode's reason and what to try next, as it…
 
-- **One MCP name in every AI tool.** 1AIVault's MCP server is now listed as `stoicsoft_1aivault` and runs through the StoicSoft MCP gateway inside the app. Your existing `oneaivault` entries move over on first start, with every changed file backed up first.
-- **Mistral Vibe and DeepSeek Harness join Chat.** When installed, either can answer in Chat, take a Council seat, write the Council's synthesis and draft memory improvements. Both run read-only.
-- **Mistral Vibe in Auto-Inject and memory import.** Auto-Inject can write your vault context into Vibe's `AGENTS.md`, and memory import reads that file.
-- **More AI tools in Install MCP.** Amp, Command Code, GitHub Copilot CLI and Qwen Code are now listed, and new tools appear as the StoicSoft agent catalog grows.
-- **Fixes:** Antigravity now finds 1AIVault in the file it reads; installing into a settings file with comments no longer wipes it; the Intel Mac app no longer carries Apple silicon components.
-
-[Full release notes](https://github.com/stoicsoft/1aivault-releases/releases/tag/v1.22.2)
+[Full release notes](https://github.com/stoicsoft/1aivault-releases/releases/tag/v1.22.3)
 <!-- /release:notes -->
 
 ## Features
