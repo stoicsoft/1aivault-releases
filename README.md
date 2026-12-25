@@ -32,27 +32,31 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.22.4](https://github.com/stoicsoft/1aivault-releases/releases/tag/v1.22.4)**, released December 13, 2026.
+**Latest: [v2.0.1](https://github.com/stoicsoft/1aivault-releases/releases/tag/v2.0.1)**, released December 25, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1AIVault-1.22.4-mac-arm64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.4/1AIVault-1.22.4-mac-arm64.dmg) | 205 MB |
-| macOS, Intel | [`1AIVault-1.22.4-mac-x64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.4/1AIVault-1.22.4-mac-x64.dmg) | 213 MB |
-| Windows installer | [`1AIVault-Setup-1.22.4.exe`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.4/1AIVault-Setup-1.22.4.exe) | 181 MB |
-| Windows, portable | [`1AIVault-1.22.4-portable.exe`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.4/1AIVault-1.22.4-portable.exe) | 180 MB |
-| Linux, AppImage | [`1AIVault-1.22.4-x86_64.AppImage`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.4/1AIVault-1.22.4-x86_64.AppImage) | 202 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1AIVault-1.22.4-amd64.deb`](https://github.com/stoicsoft/1aivault-releases/releases/download/v1.22.4/1AIVault-1.22.4-amd64.deb) | 126 MB |
+| macOS, Apple silicon | [`1AIVault-2.0.1-mac-arm64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.1/1AIVault-2.0.1-mac-arm64.dmg) | 47 MB |
+| macOS, Intel | [`1AIVault-2.0.1-mac-x64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.1/1AIVault-2.0.1-mac-x64.dmg) | 52 MB |
+| Windows installer | [`1AIVault-Setup-2.0.1.exe`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.1/1AIVault-Setup-2.0.1.exe) | 31 MB |
+| Linux, AppImage | [`1AIVault-2.0.1-x86_64.AppImage`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.1/1AIVault-2.0.1-x86_64.AppImage) | 121 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1AIVault-2.0.1-amd64.deb`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.1/1AIVault-2.0.1-amd64.deb) | 49 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `.dmg` for your chip (Apple silicon for M-series Macs). On Windows, the `Setup` installer updates itself; the `-portable.exe` is not in the update feed, so you download each new version yourself. On Linux, use the `.deb` on Debian or Ubuntu and the AppImage elsewhere. The same download runs Free and Pro: a license key unlocks Pro.
 Older versions are on the [Releases](https://github.com/stoicsoft/1aivault-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.22.4
+## What's new in 2.0.1
 
-- **Fixed semantic search being off on Apple Silicon Macs.** 1.22.3 for Apple Silicon was missing a part the on-device embedding model needs, so it could not start.
+- **Simple or Advanced from the sidebar.** Switch between the short sidebar and every module right above Settings, where you also see which version you have.
+- **Classify Now knows the free plan's topic limit.** At the limit it says so before you copy the prompt, and offers 1AIVault Pro or sorting your memories into the topics you already have.
+- **Fixed git and new terminals failing in 1DevTool with "Too many open files".** StoicSoft apps on one computer share an engine, and 1AIVault 2.0.0 could put an older one in place of 1DevTool's repaired one.
+- **Fixed related memories coming back nearly empty after updating from 1.x.** When an AI tool asks what's related to a memory, it gets up to 15 similar ones after the linked ones again, each with how alike they are.
+- **Fixed 1AIVault opening by itself while Claude Code or Codex worked.** What 1.x had set up in those tools started a whole new 1AIVault at the end of a turn.
+- **Fixed crash reports when an AI tool closed first.** 1AIVault's connection to your AI tools now ends quietly when the tool goes away.
 
-[Full release notes](https://github.com/stoicsoft/1aivault-releases/releases/tag/v1.22.4)
+[Full release notes](https://github.com/stoicsoft/1aivault-releases/releases/tag/v2.0.1)
 <!-- /release:notes -->
 
 ## Features
