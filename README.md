@@ -32,29 +32,31 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v2.0.2](https://github.com/stoicsoft/1aivault-releases/releases/tag/v2.0.2)**, released December 25, 2026.
+**Latest: [v2.0.3](https://github.com/stoicsoft/1aivault-releases/releases/tag/v2.0.3)**, released December 29, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1AIVault-2.0.2-mac-arm64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.2/1AIVault-2.0.2-mac-arm64.dmg) | 47 MB |
-| macOS, Intel | [`1AIVault-2.0.2-mac-x64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.2/1AIVault-2.0.2-mac-x64.dmg) | 52 MB |
-| Windows installer | [`1AIVault-Setup-2.0.2.exe`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.2/1AIVault-Setup-2.0.2.exe) | 31 MB |
-| Linux, AppImage | [`1AIVault-2.0.2-x86_64.AppImage`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.2/1AIVault-2.0.2-x86_64.AppImage) | 121 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1AIVault-2.0.2-amd64.deb`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.2/1AIVault-2.0.2-amd64.deb) | 49 MB |
+| macOS, Apple silicon | [`1AIVault-2.0.3-mac-arm64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.3/1AIVault-2.0.3-mac-arm64.dmg) | 54 MB |
+| macOS, Intel | [`1AIVault-2.0.3-mac-x64.dmg`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.3/1AIVault-2.0.3-mac-x64.dmg) | 59 MB |
+| Windows installer | [`1AIVault-Setup-2.0.3.exe`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.3/1AIVault-Setup-2.0.3.exe) | 36 MB |
+| Linux, AppImage | [`1AIVault-2.0.3-x86_64.AppImage`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.3/1AIVault-2.0.3-x86_64.AppImage) | 127 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1AIVault-2.0.3-amd64.deb`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.3/1AIVault-2.0.3-amd64.deb) | 56 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `.dmg` for your chip (Apple silicon for M-series Macs). On Windows, the `Setup` installer updates itself; the `-portable.exe` is not in the update feed, so you download each new version yourself. On Linux, use the `.deb` on Debian or Ubuntu and the AppImage elsewhere. The same download runs Free and Pro: a license key unlocks Pro.
 Older versions are on the [Releases](https://github.com/stoicsoft/1aivault-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 2.0.2
+## What's new in 2.0.3
 
-- **Collapse the sidebar.** Click the new button at the top of the sidebar, or press ⌥⌘S (Ctrl+Alt+S on Windows and Linux), to shrink it to icons.
-- **Every Advanced place in a small window.** When the window is narrow and the sidebar shows only icons, Advanced now keeps all of its places there instead of just the Simple ones.
-- **⌥⌘S collapses the sidebar.** The shortcut and View › Toggle Sidebar used to switch between Simple and Advanced.
-- **Fixed the green window button hanging over the sidebar's edge.** In a narrow window on Mac — the strip of icons is now wide enough for all three buttons.
+- **One card for everything you ask with.** A new chat opens on "What do you want to ask?" with the AI, model, account and memory choices in the same card you type in.
+- **Choose the exact model.** Every AI tool now lists its own models, with a search and a line on what a model is for.
+- **Choose which account answers.** If you use more than one account with a tool such as Claude Code, pick one in the Account menu, where you see what is left of each account's limits.
+- **Attach files and pictures.** Use the paperclip, paste them or drop them on the card, up to 20 to a message and 25 MB each.
+- **Dictate a message.** Press the microphone and speak for up to two minutes.
+- **Bring in a memory with @.** Type @ and a few words to add a memory to your question.
 
-[Full release notes](https://github.com/stoicsoft/1aivault-releases/releases/tag/v2.0.2)
+[Full release notes](https://github.com/stoicsoft/1aivault-releases/releases/tag/v2.0.3)
 <!-- /release:notes -->
 
 ## Features
