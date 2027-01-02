@@ -1,33 +1,126 @@
 <p align="center">
-  <a href="https://1aivault.com"><img src="images/banner.png" alt="1AIVault: Keep what your AI tools learn about your company." width="100%"></a>
+  <a href="https://1aivault.com"><img src="images/readme/hero.webp" alt="1AIVault: One memory. Every model. Your machine. A round steel vault door stands in front of the app, where a memory about pnpm is open and shows which AI saved it and which ones read it." width="100%"></a>
 </p>
 
 <h1 align="center">1AIVault</h1>
 
-<p align="center"><strong>One memory vault for every AI tool you use.</strong></p>
+<p align="center"><strong>One memory on your own computer, shared by every AI you use.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/stoicsoft/1aivault-releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/stoicsoft/1aivault-releases?label=latest&color=1D4E89"></a>
-  <img alt="Platforms" src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-1D4E89">
+  <a href="https://github.com/stoicsoft/1aivault-releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/stoicsoft/1aivault-releases?label=latest&style=for-the-badge&labelColor=24292F&color=0E7C93" height="28"></a>
+  <a href="#download"><img alt="For macOS, Windows and Linux" src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-0E7C93?style=for-the-badge" height="28"></a>
+  <a href="https://github.com/stoicsoft/1aivault-releases"><img alt="Stars" src="https://img.shields.io/github/stars/stoicsoft/1aivault-releases?label=%E2%98%85%20Stars&style=for-the-badge&labelColor=24292F&color=0E7C93" height="28"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/stoicsoft/1aivault-releases/releases/latest"><strong>Download</strong></a>
+  <a href="#download"><strong>Download</strong></a>
   &nbsp;·&nbsp;
   <a href="https://1aivault.com">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://1aivault.com/docs">Docs</a>
   &nbsp;·&nbsp;
   <a href="https://1aivault.com/download#changelog">Changelog</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/stoicsoft/1aivault-releases/issues">Report an issue</a>
+  &nbsp;·&nbsp;
+  <a href="https://stoicsoft.com/discord">Discord</a>
 </p>
 
----
+Tell Claude Code something once, and Codex, Cursor and your local model know it too. 1AIVault keeps what you tell your AI tools in one vault on your computer and hands it to whichever one you open next. It also runs AI models on your own machine, works through jobs at night and keeps your API keys out of the chat.
 
-1AIVault is a local-first desktop app that collects what you tell your AI tools and gives it back to all of them. It imports your conversations from Claude Code, Codex, Cursor, Gemini CLI and other tools, sorts them into topics, and serves them over MCP, so the next session in any tool starts already knowing your projects, decisions and preferences. It is for people who use more than one AI tool and are tired of explaining the same context again.
+> [!TIP]
+> **Is 1AIVault useful to you? Press Star at the top of this page.** It helps other people find it. To hear about new versions, choose **Watch → Custom → Releases**.
 
-- **Your vault stays on your computer.** It is a local SQLite database, with no 1AIVault account and no cloud copy. Search runs on your device.
-- **Connect once, recall everywhere.** 1AIVault installs its MCP server into the AI apps it finds, and the server reads the vault even when the app window is closed.
-- **Free up to 2,000 entries.** Pro is a one-time license, not a subscription.
+## What it does
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://1aivault.com/docs/en/memories/collect"><img src="images/readme/collect.webp" alt="The Collect screen: conversations from Claude Code, Codex, Gemini CLI, Cursor and four more tools, ready to import" width="100%"></a>
+
+#### [Collect](https://1aivault.com/docs/en/memories/collect)
+
+**Bring in what your AI tools already know.**
+
+- Conversations from 19 AI tools on your computer.
+- ChatGPT, Claude and Grok on the web, through the browser extension.
+- Your `CLAUDE.md` and `AGENTS.md`, Obsidian and Notion too.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://1aivault.com/local-ai"><img src="images/readme/local-ai.webp" alt="The Local AI screen: two Qwen3 models are ready to use, more can be installed, and one is marked too big for this Mac" width="100%"></a>
+
+#### [Local AI](https://1aivault.com/local-ai)
+
+**Run a model on your own computer.**
+
+- Qwen3, Llama, Granite, gpt-oss and Mistral.
+- It tells you what fits your computer.
+- Works offline, and nothing you type leaves it.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://1aivault.com/docs/en/local-ai/overnight"><img src="images/readme/overnight.webp" alt="Three jobs for tonight and two that are done, with the time they may run" width="100%"></a>
+
+#### [Overnight](https://1aivault.com/docs/en/local-ai/overnight)
+
+**Queue it in the evening, read it in the morning.**
+
+- Your local model works while you sleep.
+- Only at night, or whenever the computer is idle.
+- It can wait until the charger is in.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://1aivault.com/docs/en/ai-tools/secrets"><img src="images/readme/secrets.webp" alt="A secret that asks each time, with a log of who got it and when" width="100%"></a>
+
+#### [Secrets](https://1aivault.com/docs/en/ai-tools/secrets)
+
+**An AI can use a key without seeing it in the chat.**
+
+- You choose: ask each time, always or never.
+- The key goes into a private file for 15 minutes.
+- A log shows who used it and when.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://1aivault.com/docs/en/ai-tools/skills"><img src="images/readme/skills.webp" alt="A skill called release-notes, with its name, when to use it and its instructions" width="100%"></a>
+
+#### [Skills](https://1aivault.com/docs/en/ai-tools/skills)
+
+**Write an instruction once, use it in every AI.**
+
+- One library for all your AI tools.
+- Checked as you write, so an agent can find it.
+- Use it in the chat with a slash.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://1aivault.com/docs/en/ai-tools/mcp-servers"><img src="images/readme/mcp.webp" alt="Three MCP servers, with the tools that run on their own, the ones that ask first and the ones that are never offered" width="100%"></a>
+
+#### [MCP servers](https://1aivault.com/docs/en/ai-tools/mcp-servers)
+
+**Set up a server once for every AI tool.**
+
+- Pick which AI gets which server.
+- Choose what runs on its own and what asks you first.
+- A backup is made before it writes to a settings file.
+
+</td>
+</tr>
+</table>
+
+Also here: chat with your vault, a council of up to eight models that vote on a decision, topics, workspaces for each client, text from pictures and a quick panel. [See every feature](https://1aivault.com/features)
 
 ## Download
 
@@ -43,8 +136,29 @@
 | Linux, Debian and Ubuntu (.deb) | [`1AIVault-2.0.4-amd64.deb`](https://github.com/stoicsoft/1aivault-releases/releases/download/v2.0.4/1AIVault-2.0.4-amd64.deb) | 56 MB |
 <!-- /release:download -->
 
-On a Mac, pick the `.dmg` for your chip (Apple silicon for M-series Macs). On Windows, the `Setup` installer updates itself; the `-portable.exe` is not in the update feed, so you download each new version yourself. On Linux, use the `.deb` on Debian or Ubuntu and the AppImage elsewhere. The same download runs Free and Pro: a license key unlocks Pro.
 Older versions are on the [Releases](https://github.com/stoicsoft/1aivault-releases/releases) page.
+
+<details>
+<summary><strong>Which file do I need?</strong></summary>
+<br>
+
+- **Mac:** `mac-arm64.dmg` for Apple silicon (M1 and later), `mac-x64.dmg` for Intel. macOS 13 or later. Both are signed and notarized.
+- **Windows:** the `Setup` file, for 64-bit Windows 10 or 11. It isn't signed yet, so Windows may warn you the first time: choose **More info**, then **Run anyway**.
+- **Ubuntu or Debian:** the `.deb`. Ubuntu 22.04, Debian 12 or later.
+- **Other Linux systems:** the AppImage, on a 64-bit system about as new as Ubuntu 22.04.
+- The `.zip`, `.app.tar.gz` and `.sig` files are for the updater inside the app. You don't need them.
+
+</details>
+
+<details>
+<summary><strong>Coming from 1AIVault 1.x or 1LocalAITool?</strong></summary>
+<br>
+
+The first time 2.0 opens, it copies your 1.x vault into its own and never changes the old one. It also picks up the models and night jobs of 1LocalAITool, which is now a part of this app. [What comes along, and what 2.0 doesn't have yet](https://1aivault.com/docs/en/getting-started/update-from-1x)
+
+If you bought 1LocalAITool, your key for 1AIVault is free. It is in [your account](https://store.stoicsoft.com/en/manage).
+
+</details>
 
 <!-- release:notes -->
 ## What's new in 2.0.4
@@ -59,88 +173,47 @@ Older versions are on the [Releases](https://github.com/stoicsoft/1aivault-relea
 [Full release notes](https://github.com/stoicsoft/1aivault-releases/releases/tag/v2.0.4)
 <!-- /release:notes -->
 
-## Features
+## Connect your AI tools
 
-### Capture and organize
+1AIVault is an MCP server. Its setup connects Claude Code, Codex, Cursor and 22 more tools for you, and makes a backup of each settings file first. Then you just ask:
 
-- **Import your conversations.** Chat history from Claude Code, Codex, Gemini CLI, Cursor, Cline, OpenCode, GitHub Copilot and more, once or live as you work. A browser extension captures ChatGPT, Claude and Grok web chats, and you can bring in ChatGPT exports, claude.ai memory, Obsidian and Notion exports and your `CLAUDE.md` or rules files.
-- **Topics that keep themselves current.** Every entry is classified into topics with a running digest, by a local model through Ollama or an AI CLI you already use. Duplicates and contradictions go to a Conflicts list for you to settle.
-- **Relationship maps.** Draw how projects, topics and memories relate, and connected AI tools follow those connections when they answer.
-- **Workspaces.** Give each project or client its own vault. AI tools working inside a bound project folder read and write that folder's workspace.
+> What did we decide about refunds?
 
-### Recall in every tool
+Your agent searches the vault and answers with what you told another AI last month. [How to connect your tools](https://1aivault.com/docs/en/ai-tools/connect-your-tools)
 
-- **MCP server in one click.** Connect Claude Code, Claude Desktop, Codex, Cursor, Gemini CLI, Cline, Antigravity and other MCP apps. Tools search the vault with keyword and on-device semantic search.
-- **Auto-Inject.** Write a short brief of your most relevant context into each tool's instructions file, so a new session starts caught up. You preview it first, and 1AIVault never touches the parts of the file you wrote.
-- **Neuron and Focus Briefs.** See exactly how each recall was made, and build a task-ready brief of the memories that matter for what you are doing now.
+## Your vault stays with you
 
-### Ask, decide and reuse
+- There is no account, and we can't read your vault. It is a file on your computer.
+- Search by meaning runs on your computer too, with a small model of 37 MB.
+- When you ask a cloud AI something, the memories it needs go with your question, like anything you type there. With a local model, nothing leaves the computer.
 
-- **Chat and Council.** @mention several of your installed coding CLIs in one chat with your vault in every turn, or have a panel of agents vote on a decision that you accept or reject.
-- **Skills and MCP Registry.** Keep one library of skills and convert them for other CLIs, and define MCP servers once, then apply them to each AI app after reviewing the diff.
-- **Agent Usage.** See sessions, tokens and list-price estimates from the logs your AI tools already write, computed on your machine and off until you turn it on.
+## Free, or $58 once
 
-### Protect and sync
+| | Free, with no end date | Pro |
+|---|---|---|
+| **Memories** | 4,000 | No limit |
+| **Topics** | 100 | No limit |
+| **Overnight jobs** | 50 | No limit |
+| **Sync between your computers** | No | Yes |
+| **Vault Lock** | No | Yes |
+| **Everything else** | Yes | Yes |
 
-- **Secret Vault.** API keys, tokens and passwords found in your memories move into an encrypted Secret Vault, and AI tools can use a key by name without the value entering the chat.
-- **Folder sync and Vault Lock (Pro).** Keep devices in step through a folder you choose, such as Dropbox, iCloud Drive, OneDrive or your own server, encrypted or readable, and lock the app behind a passphrase.
-
-## Screenshots
-
-<p align="center"><img src="images/screenshots/01-dashboard.jpg" alt="1AIVault dashboard with memory, topic, classification and source totals, a 26-week memory activity heatmap, usage and vault status cards, and a recent activity list of saves from Kimi Code, Codex, Gemini and Cline" width="100%"></p>
-<p align="center"><sub><b>Dashboard.</b> Memory and topic counts, a 26-week activity map, sync status and the latest saves from each AI tool, in one window.</sub></p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top"><img src="images/screenshots/02-topics.jpg" alt="Entries view with the topics list on the left and a topic called Ledgerline Billing open, showing its digest, aliases, sources and a timeline of 50 entries" width="380"><br><sub><b>Topics.</b> Each topic keeps a running digest, the tools its entries came from and a dated timeline of those entries, and you can refresh or reclassify it.</sub></td>
-    <td width="50%" valign="top"><img src="images/screenshots/03-workspaces.jpg" alt="Workspace switcher open in the sidebar over the Workspaces settings page, listing four workspaces with their entry counts and bound project folders" width="380"><br><sub><b>Workspaces.</b> Keep a separate vault for each project or client, switch from the sidebar, and bind project folders so AI tools working there use that workspace.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><img src="images/screenshots/04-mcp-connection.jpg" alt="Connection page on the Install MCP tab, listing AI tools such as ChatGPT, Codex CLI, Gemini CLI, Kimi Code, Antigravity CLI and Cursor with Install or Uninstall buttons" width="380"><br><sub><b>Install MCP.</b> 1AIVault finds the AI tools on your computer and adds its MCP server to each one with a click; Auto-Inject, Activity, Memory Reads and Diagnostics are on the same page.</sub></td>
-    <td width="50%" valign="top"><img src="images/screenshots/05-neuron.jpg" alt="Neuron page with embedding coverage, tokens per recall, semantic health and recall latency cards, a list of recent recalls, and the recall route chart for one query" width="380"><br><sub><b>Neuron.</b> Every recall an AI tool makes is traced, so you can replay how keyword and semantic search found the entries it got back.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><img src="images/screenshots/06-chat.jpg" alt="Unified Chat with a question addressed to @claude and @codex, and Claude Code's answer drawn from the vault" width="380"><br><sub><b>Chat.</b> Ask several of your installed coding CLIs at once with @mentions, and each one answers with your vault as context.</sub></td>
-    <td width="50%" valign="top"><img src="images/screenshots/07-council.jpg" alt="Council session on the question Free tier or trial, with Claude Code, Codex, Gemini and OpenCode each voting with a confidence score and the memories they cite" width="380"><br><sub><b>Council.</b> A panel of agents votes on a decision, each citing the memories it used, and you accept or reject the verdict.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><img src="images/screenshots/08-skills.jpg" alt="Skills library listing six skills such as code_review_checklist and decision_log, with the selected skill's Markdown open and a Convert button" width="380"><br><sub><b>Skills.</b> Keep one library of skills, edit them in place, and convert a skill for Claude Code, Codex, OpenCode, Gemini or Qwen.</sub></td>
-    <td width="50%" valign="top"><img src="images/screenshots/09-agent-usage.jpg" alt="Agent Usage analysis with session, prompt, token and list-price cards, a heatmap of when you work, and the tool mix between Claude Code and Codex" width="380"><br><sub><b>Agent Usage.</b> Sessions, tokens and list-price estimates read from the logs your AI tools already write, computed on your computer.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><img src="images/screenshots/10-secret-vault.jpg" alt="Secrets view with an inbox of three items to review and a table of stored secret names with their kind, how many memories use them, when they were last used and their AI access setting" width="380"><br><sub><b>Secret Vault.</b> Keys found in your memories move here, and when an AI tool asks for one by name you decide, per secret, whether it gets it.</sub></td>
-    <td></td>
-  </tr>
-</table>
+Pro is $58 once for one computer, $98 for three and $138 for five, in any mix of Mac, Windows and Linux, with a year of updates. After that the version you have keeps working, and another year is $29 if you want it. You can get your money back in the first 7 days. [See the price](https://1aivault.com/pricing)
 
 ## Updates
 
-1AIVault updates itself with [electron-updater](https://www.electron.build/docs/features/auto-update). Each release carries three update files, `latest-mac.yml`, `latest.yml` (Windows) and `latest-linux.yml`, which list the files for that platform with their size and SHA-512 hash; the app checks the hash before it installs an update. `latest-mac.yml` lists the macOS `.zip` and `.dmg` files, `latest.yml` the `Setup` installer, and `latest-linux.yml` the AppImage and `.deb`. The `.blockmap` files attached next to the macOS and Windows builds let the updater download only the parts that changed. Only published releases are served as updates, drafts are not.
+1AIVault updates itself. It looks at the latest release here and checks the signature of each update before it installs anything. [How to turn that off](https://1aivault.com/docs/en/getting-started/updates)
 
-## System requirements
+## Help
 
-| Platform | Requirement |
-|---|---|
-| macOS | macOS 13 Ventura or later, Apple silicon or Intel. Older Macs can keep using 1AIVault 1.18.0. |
-| Windows | Windows 10 or 11, 64-bit |
-| Linux | 64-bit (x86_64); `.deb` for Debian/Ubuntu, AppImage for other distributions |
-
-## Pricing
-
-| | Free | Pro |
-|---|---|---|
-| Price | $0, forever | One-time: $29 for 1 device, $59 for 3, $89 for 5 |
-| Entries | 2,000 | Unlimited |
-| Topics | 50 | Unlimited |
-| Devices | 1 | 1, 3 or 5 |
-
-Free includes every MCP integration, the browser extension, topic classification, skills and JSON export, and reading and deleting stay free past the cap. Pro adds Rich and Max auto-inject, per-project targets, folder sync, Vault Lock and publishing skill packs. Every Pro license includes 12 months of updates; after that the app keeps working on the last version you received, and renewing re-enables updates. Commercial team use is $50 per seat per year. There is a 7-day money-back guarantee, and 1AIVault is also included in StoicSoft bundles. See [1aivault.com/pricing](https://1aivault.com/pricing).
-
-## Support
-
-- **Bugs and requests:** [GitHub Issues](https://github.com/stoicsoft/1aivault-releases/issues)
-- **Email:** hello@stoicsoft.com
+- **Something is broken, or missing?** [Open an issue](https://github.com/stoicsoft/1aivault-releases/issues), or post on the [feedback board](https://feedback.stoicsoft.com), where you can also vote on what comes next.
+- **A question about your key?** Write to [hello@stoicsoft.com](mailto:hello@stoicsoft.com).
+- **Want to talk?** Join the [Discord](https://stoicsoft.com/discord).
 
 ---
 
-<p align="center">Made by <a href="https://stoicsoft.com">StoicSoft</a> · This repository hosts installers and the update feed; the source code lives elsewhere.</p>
+<p align="center">
+  Made by <a href="https://stoicsoft.com">StoicSoft</a> in Nha Trang, Vietnam. This repository holds the installers and the update feed. The app is not open source.
+  <br>
+  Also from us: <a href="https://github.com/stoicsoft/1devtool-releases">1DevTool</a> · <a href="https://github.com/stoicsoft/1mediatool-releases">1MediaTool</a> · <a href="https://github.com/stoicsoft/1marketing-tool-release">1MarketingTool</a> · <a href="https://github.com/stoicsoft/server-compass-releases">Server Compass</a> · <a href="https://github.com/stoicsoft/1machinetool-releases">1MachineTool</a>
+</p>
